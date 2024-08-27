@@ -28,7 +28,7 @@ For detailed usage instructions and examples, please refer to the [Usage Guide](
 
 ## Example
 
-![Raw Image](docs/image.jpg)
+![Raw Image](https://raw.githubusercontent.com/ivanrj7j/Font/main/docs/image.jpg)
 
 ```python
 renderedImage = putTTFText(image, "Hello world!\nI'm rendering text!", (0, 0), "alktall.ttf", 1000, color=(255, 0, 0), spacing=20, wordSpacing=100, lineSpacing=30, backBox=(0, 0, 0), align="center")
